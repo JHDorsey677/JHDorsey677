@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey folks, I'm JHDorsey677
 
-<!--
-**JHDorsey677/JHDorsey677** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Site reliability engineer who enjoys notebooks
 
-Here are some ideas to get you started:
+I'm a site reliability engineer. Keep calm and refactor.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- 🧪 Exploring automation
+- 🔨 Building a data pipeline
+- 📚 Learning Swift and Python
+
+## Toolbox
+
+- `Go`
+- `TypeScript`
+- `OCaml`
+- `Python, Go & Rust`
+- `Julia`
+- `Rust`
+- `JavaScript`
+
+## Who am I
+
+- 🎯 Interested in CSS and developer tooling
+- 📍 Based in Chicago, United States
+
+_That's all for now — have a great day._
